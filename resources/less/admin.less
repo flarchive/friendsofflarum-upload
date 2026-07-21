@@ -1,0 +1,109 @@
+@import "./admin/sharedUploadPage.less";
+@import "./common/sharedFileUploadModal.less";
+@import "./common/uploadedFile.less";
+@import "./common/fileList.less";
+
+.UploadPage {
+  padding: 1.5rem 0;
+
+  @media @desktop-up {
+    &-container.container {
+      max-width: 900px;
+      margin: 0;
+    }
+
+    fieldset {
+      margin-bottom: 2rem;
+    }
+  }
+
+  &-mimeTypes {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  &-maxFileSize {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    max-width: 320px;
+
+    &-value {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    &-unit {
+      flex: 0 0 auto;
+
+      select {
+        width: auto;
+      }
+    }
+  }
+
+  &-mimeTypeRow {
+    display: grid;
+    grid-template-columns: minmax(160px, 2fr) minmax(120px, 1fr) minmax(180px, 1.5fr) minmax(120px, 1fr) auto;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  &-mimeTypeRow .Select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+
+    select {
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+    }
+  }
+
+  &-mimeTypeInput,
+  &-mimeTypePermission {
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  &-mimeTypeRow--invalid input.UploadPage-mimeTypeInput {
+    border-color: var(--alert-error-color);
+    box-shadow: 0 0 0 1px var(--alert-error-color);
+  }
+
+  &-mimeTypeAdd {
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--muted-color);
+  }
+
+  &-templateList {
+    margin: 0.5rem 0 1rem;
+    padding-left: 1.5rem;
+
+    li {
+      margin-bottom: 0.25rem;
+    }
+  }
+
+  &-composerButtons {
+    .Form-group {
+      margin-bottom: 0;
+    }
+  }
+
+  &-adapter {
+    margin-top: 1rem;
+
+    &--imgur .icon {
+      color: #ffcc00;
+    }
+
+    fieldset {
+      margin-bottom: 1.5rem;
+    }
+  }
+}
