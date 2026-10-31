@@ -1,0 +1,109 @@
+{
+    "name": "fof/upload",
+    "description": "The file upload extension for the Flarum forum with insane intelligence.",
+    "keywords": [
+        "upload",
+        "uploader",
+        "flarum",
+        "file",
+        "image",
+        "video",
+        "document"
+    ],
+    "type": "flarum-extension",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "FoF Team",
+            "email": "team@friendsofflarum.org",
+            "homepage": "https://friendsofflarum.org"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/FriendsOfFlarum/upload/issues",
+        "source": "https://github.com/FriendsOfFlarum/upload",
+        "forum": "https://discuss.flarum.org/d/4154"
+    },
+    "homepage": "https://friendsofflarum.org",
+    "funding": [
+        {
+            "type": "website",
+            "url": "https://opencollective.com/fof/donate"
+        }
+    ],
+    "require": {
+        "ext-json": "*",
+        "enshrined/svg-sanitize": "^1.0",
+        "flarum/core": "^2.0.0",
+        "guzzlehttp/guzzle": "^6.0 || ^7.0",
+        "ramsey/uuid": "^3.5.2 || ^4",
+        "softcreatr/php-mime-detector": "^5.2"
+    },
+    "replace": {
+        "flagrow/upload": "*"
+    },
+    "suggest": {
+        "league/flysystem-aws-s3-v3": "Uploads to AWS S3 and compatible buckets using API version 3."
+    },
+    "require-dev": {
+        "league/flysystem-aws-s3-v3": "^3.31",
+        "flarum/gdpr": "^2.0.0",
+        "flarum/phpstan": "2.x-dev",
+        "flarum/testing": "^2.0.1",
+        "flarum/tags": "^2.0.0"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-2.x": "2.x-dev"
+        },
+        "flarum-extension": {
+            "title": "FoF Upload",
+            "category": "feature",
+            "icon": {
+                "name": "fas fa-file-upload",
+                "backgroundColor": "#e74c3c",
+                "color": "#fff"
+            }
+        },
+        "flagrow": {
+            "discuss": "https://discuss.flarum.org/d/4154"
+        },
+        "flarum-cli": {
+            "modules": {
+                "githubActions": true,
+                "typescript": true,
+                "backendTesting": true
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "FoF\\Upload\\": "src/"
+        }
+    },
+    "scripts": {
+        "analyse:phpstan": "phpstan analyse --memory-limit=1G",
+        "clear-cache:phpstan": "phpstan clear-result-cache",
+        "test": [
+            "@test:unit",
+            "@test:integration"
+        ],
+        "test:unit": "phpunit -c tests/phpunit.unit.xml",
+        "test:integration": "phpunit -c tests/phpunit.integration.xml",
+        "test:setup": "@php tests/integration/setup.php"
+    },
+    "scripts-descriptions": {
+        "analyse:phpstan": "Run static analysis",
+        "test": "Runs all tests.",
+        "test:unit": "Runs all unit tests.",
+        "test:integration": "Runs all integration tests.",
+        "test:setup": "Sets up a database for use with integration tests. Execute this only once."
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "FoF\\Upload\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
