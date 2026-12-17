@@ -2,24 +2,13 @@
 
 > **Read-only archive of released versions of flagrow/upload.** Not for installation: use [Packagist](https://packagist.org/packages/flagrow/upload) or the [upstream repository](https://github.com/FriendsOfFlarum/upload).
 
-**148** versions archived · Latest: [`2.1.2`](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v2.1.2) · License: `MIT` · Flarum: `^2.0.0`
+**0** versions archived · Latest: [`2.1.3`](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v2.1.3) · License: `MIT` · Flarum: `^2.0.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| `0.1.0` | 2016-11-03 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.1.0) |
-| `0.1.1` | 2016-11-04 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.1.1) |
-| `0.1.2` | 2016-11-04 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.1.2) |
-| `0.1.3` | 2016-11-04 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.1.3) |
-| `0.2.0` | 2016-11-07 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.2.0) |
-| `0.2.1` | 2016-11-09 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.2.1) |
-| `0.3.0` | 2016-11-11 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.3.0) |
-| `0.3.1` | 2016-11-14 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.3.1) |
-| `0.3.2` | 2016-11-21 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.3.2) |
-| `0.3.3` | 2016-11-22 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.3.3) |
-
-[View all 148 versions](https://github.com/flarchive/friendsofflarum-upload/tags)
+| — | — | — | — |
 
 Catalog entry: [packages/friendsofflarum-upload.json](https://github.com/flarchive/archive-index/blob/main/packages/friendsofflarum-upload.json)
 
