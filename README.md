@@ -2,13 +2,24 @@
 
 > **Read-only archive of released versions of flagrow/upload.** Not for installation: use [Packagist](https://packagist.org/packages/flagrow/upload) or the [upstream repository](https://github.com/FriendsOfFlarum/upload).
 
-**0** versions archived · Latest: [`2.1.3`](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v2.1.3) · License: `MIT` · Flarum: `^2.0.0`
+**149** versions archived · Latest: [`2.1.3`](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v2.1.3) · License: `MIT` · Flarum: `^2.0.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `0.1.0` | 2016-11-03 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.1.0) |
+| `0.1.1` | 2016-11-04 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.1.1) |
+| `0.1.2` | 2016-11-04 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.1.2) |
+| `0.1.3` | 2016-11-04 | `^0.1.0-beta.6` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.1.3) |
+| `0.10.0` | 2020-08-04 | `>=0.1.0-beta.12 <0.1.0-beta.14` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.10.0) |
+| `0.10.1` | 2020-12-06 | `>=0.1.0-beta.12 <0.1.0-beta.14` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.10.1) |
+| `0.11` | 2020-11-10 | `>=0.1.0-beta.14 <0.1.0-beta.16` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.11) |
+| `0.11.1` | 2020-11-26 | `>=0.1.0-beta.14 <0.1.0-beta.16` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.11.1) |
+| `0.11.2` | 2020-11-28 | `>=0.1.0-beta.14 <0.1.0-beta.16` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.11.2) |
+| `0.11.3` | 2020-12-06 | `>=0.1.0-beta.14 <0.1.0-beta.16` | [Browse](https://github.com/flarchive/friendsofflarum-upload/tree/archive/v0.11.3) |
+
+[View all 149 versions](https://github.com/flarchive/friendsofflarum-upload/tags)
 
 Catalog entry: [packages/friendsofflarum-upload.json](https://github.com/flarchive/archive-index/blob/main/packages/friendsofflarum-upload.json)
 
